@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="KnightmareInjector/KnightmareInjector.vcxproj" Id="fd545d42-5f8f-48ff-b616-2904a021a0c1" />
+</Solution>
